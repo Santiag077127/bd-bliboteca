@@ -1,0 +1,3 @@
+databaseChangeLog:
+  - include:
+      file: 00_extensions/0001_crear_extension_uuid.sql
