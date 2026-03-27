@@ -1,4 +1,0 @@
--- CREATE SCHEMA
-CREATE SCHEMA security;
-CREATE SCHEMA inventory;
-CREATE SCHEMA bill;

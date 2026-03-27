@@ -1,3 +1,0 @@
-databaseChangeLog:
-  - include:
-      file: 00_extensions/0001_tables.sql
