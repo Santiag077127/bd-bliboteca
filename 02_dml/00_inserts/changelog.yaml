@@ -1,1 +1,15 @@
-databaseChangeLog: []
+databaseChangeLog: 
+  - changeSet:
+      id: 002-insert-data-biblioteca
+      author: Santiagogordoperez
+      labels: HU-01
+      changes:
+        - sqlFile:
+            path: 02_dml/00_inserts/biblioteca-inserts.sql
+            stripComments: false
+            splitStatements: false
+      rollback:
+        - sqlFile:
+            path: 05_rollbacks/02_dml/00_inserts/biblioteca-inserts.sql
+            stripComments: false
+            splitStatements: false
