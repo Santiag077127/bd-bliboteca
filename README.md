@@ -1,3 +1,4 @@
+
 # Shopping Cart DB
 
 Repositorio minimo para versionar la base de datos base de Shopping Cart con Liquibase y PostgreSQL.
@@ -498,3 +499,4 @@ Cuando el flujo funciona correctamente, la base queda con:
 - extension `uuid-ossp`
 - schemas `security`, `inventory`, `bill`
 - tablas `role`, `user`, `form`, `category`, `product`, `inventory`, `bill`, `bill_item`
+
